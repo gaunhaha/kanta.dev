@@ -107,12 +107,6 @@
                         class="mt-5 font-display text-display-sm font-bold text-content-strong">
                         {{ t('Home.Sections.aboutTitle') }}
                     </h2>
-
-                    <div v-reveal="{ delay: 200, variant: 'scale' }"
-                        class="mt-10 hidden overflow-hidden rounded-card border border-hairline/8 lg:block">
-                        <img src="@/assets/images/selfie.jpg" alt="Kanta"
-                            class="h-64 w-full object-cover transition-transform duration-700 ease-smooth hover:scale-105" />
-                    </div>
                 </div>
 
                 <div class="flex flex-col gap-6">
