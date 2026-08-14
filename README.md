@@ -1,21 +1,57 @@
-# Vue 3 + TypeScript + Vite + TailwindCSS
+# kanta.dev
 
-這個專案展示了我在前端開發中的技巧，使用了 Vue 3、TypeScript 和 Vite。專案中包含了多種功能和組件，旨在展示我在現代前端技術中的應用能力。透過這個專案，您可以看到我如何運用 Vue 3 的 <script setup> 單文件組件 (SFCs) 來構建高效且可維護的應用程式。
+Kanta Chen 的個人網站與履歷。這個網站本身就是作品的一部分：設計系統、捲動動畫與雙語切換全部手刻，沒有使用現成的模板或 UI Kit。
 
-- Vite 提供極快的開發伺服器啟動速度和即時的模組熱替換（HMR）。
-- Vue Router 用於管理 SPA（單頁應用程式）的路由。
-- TailwindCSS 用於設計網頁樣式，提供實用的 CSS 工具。
-- Pinia 用於管理應用的狀態，提供簡單且強大的狀態管理功能。
-- Axios 用於處理 API 請求，簡化 HTTP 請求的處理。
-- i18n 用於處理多語系，提供便捷的國際化支持。
-- Composition API 用於管理組件的邏輯和狀態，提供更靈活和可組合的開發方式。
+**技術**：Vue 3（Composition API / `<script setup>`）、TypeScript、Vite、Tailwind CSS、SCSS、Pinia、Vue Router、vue-i18n
 
-This project showcases my frontend development skills using Vue 3, TypeScript, and Vite. It includes various features and components designed to demonstrate my proficiency in modern frontend technologies. Through this project, you can see how I utilize Vue 3's <script setup> Single File Components (SFCs) to build efficient and maintainable applications.
+## 內容
 
-- Vite provides extremely fast development server startup and instant module hot replacement (HMR).
-- Vue Router is used for managing routes in SPA (Single Page Applications).
-- TailwindCSS is used for designing web styles, offering practical CSS utilities.
-- Pinia is used for managing application state, providing simple yet powerful state management features.
-- Axios is used for handling API requests, simplifying the process of HTTP requests.
-- i18n is used for handling multiple languages, providing convenient internationalization support.
-- Composition API is used for managing component logic and state, providing more flexible and composable development.
+- **首頁** — 自我介紹、專注領域、技術堆疊與聯絡方式
+- **履歷** — 技能、工作經歷、專案、Side Project、其他經歷與學歷
+- **小遊戲** — 打地鼠、走迷宮
+
+## 特點
+
+- 自訂設計 token 與語意化色彩，深淺色主題即時切換
+- 自製 `v-reveal` 指令搭配 IntersectionObserver，統一處理捲動進場動畫
+- 繁體中文 / 英文雙語，所有文案集中於 i18n 資源檔
+- 響應式版面，桌機、平板與手機各自最佳化
+
+## 開發
+
+```bash
+npm install
+npm run dev      # 開發伺服器
+npm run build    # 型別檢查 + 打包
+npm run preview  # 預覽打包結果
+```
+
+---
+
+# kanta.dev
+
+Kanta Chen's personal site and résumé. The site is a portfolio piece in itself — the design system, scroll choreography and bilingual support are all hand-rolled, with no template or UI kit.
+
+**Built with**: Vue 3 (Composition API / `<script setup>`), TypeScript, Vite, Tailwind CSS, SCSS, Pinia, Vue Router, vue-i18n
+
+## Contents
+
+- **Home** — introduction, focus areas, stack and contact
+- **Résumé** — skills, work experience, projects, side projects, other experience and education
+- **Games** — Whack-a-Mole and a maze game
+
+## Highlights
+
+- Custom design tokens and semantic colours, with instant light/dark theme switching
+- A hand-written `v-reveal` directive over IntersectionObserver, driving every scroll-in animation
+- Traditional Chinese / English, with all copy centralised in i18n resource files
+- Responsive layout tuned separately for desktop, tablet and mobile
+
+## Development
+
+```bash
+npm install
+npm run dev      # dev server
+npm run build    # type-check + build
+npm run preview  # preview the build
+```
