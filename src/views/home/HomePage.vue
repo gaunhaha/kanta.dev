@@ -226,6 +226,7 @@ const aboutParagraphs = [
     'Home.AboutMe.text2',
     'Home.AboutMe.text3',
     'Home.AboutMe.text4',
+    'Home.AboutMe.text5',
 ];
 const focusItems = [1, 2, 3];
 
