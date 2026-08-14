@@ -158,6 +158,14 @@
                     {{ tech }}
                 </span>
             </div>
+
+            <div v-reveal="{ delay: 160 }" class="mt-12 flex justify-center">
+                <RouterLink to="/resume" id="stack-resume-button"
+                    class="group inline-flex items-center gap-2.5 rounded-full border border-hairline/12 px-7 py-3.5 text-sm font-medium text-content-strong transition-all duration-300 hover:-translate-y-0.5 hover:border-accent/40 hover:text-accent">
+                    {{ t('Home.Sections.stackCta') }}
+                    <i class="fa-solid fa-arrow-right text-xs transition-transform duration-300 group-hover:translate-x-1"></i>
+                </RouterLink>
+            </div>
         </section>
 
         <!-- ============ 聯絡 ============ -->
