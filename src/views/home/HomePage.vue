@@ -240,7 +240,7 @@ const stats = [
 // 這一區講的是「這個網站」用了什麼，所以只列本專案實際使用的技術
 const stack = [
     'Vue 3', 'TypeScript', 'Vite', 'Tailwind CSS', 'SCSS', 'Pinia',
-    'Vue Router', 'Element Plus', 'Chart.js', 'vue-i18n', 'Axios',
+    'Vue Router', 'Element Plus', 'vue-i18n',
 ];
 
 // 跑馬燈呈現的是履歷上的主力技術
