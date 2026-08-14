@@ -42,7 +42,7 @@
                 <!-- 主要動作 -->
                 <div class="hero-fade mt-10 flex flex-wrap items-center gap-3" :class="{ 'is-revealed': heroIn }"
                     style="--d: 720ms">
-                    <RouterLink to="/skill" id="more-button"
+                    <RouterLink to="/resume" id="more-button"
                         class="group inline-flex items-center gap-2.5 rounded-full bg-accent px-6 py-3 text-sm font-medium text-accent-contrast transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow">
                         {{ t('Home.Hero.ctaWork') }}
                         <i class="fa-solid fa-arrow-right text-xs transition-transform duration-300 group-hover:translate-x-1"></i>

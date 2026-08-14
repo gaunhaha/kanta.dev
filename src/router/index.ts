@@ -23,8 +23,8 @@ export const routes: Array<RouteRecordRaw> = [
                 component: HomePage,
             },
             {
-                path: "/skill",
-                name: "skill",
+                path: "/resume",
+                name: "resume",
                 component: () =>
                     import("@/views/skill/Skill.vue"),
             },

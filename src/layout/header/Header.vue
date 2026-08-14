@@ -132,7 +132,7 @@ const isGamesOpen = ref(false);
 
 const navItems = [
     { path: '/', label: 'Menu.home' },
-    { path: '/skill', label: 'Menu.skill' },
+    { path: '/resume', label: 'Menu.resume' },
 ];
 
 const gameItems = [

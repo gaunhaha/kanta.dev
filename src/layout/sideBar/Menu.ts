@@ -13,7 +13,7 @@ export class SideBarMenu {
 
 export const sideBarMenus = [
     new SideBarMenu("home", "home", "fa fa-home", "/"),
-    new SideBarMenu("skill", "skill", "fa-solid fa-wrench", "/skill"),
+    new SideBarMenu("resume", "resume", "fa-solid fa-file-lines", "/resume"),
     new SideBarMenu("whackAMole", "whackAMole", "fa fa-gamepad", "/whack-a-mole"),
     new SideBarMenu("mazeGame", "mazeGame", "fa fa-star", "/maze-game"),
 ]
