@@ -36,12 +36,32 @@ const groups = [
     {
         labelKey: 'Skill.SkillList.frontendFramework',
         icon: 'fa-solid fa-layer-group',
-        items: ['Vue 3', 'Vue 2', 'Nuxt.js', 'Pinia', 'Vue Router', 'Vuex', 'Composition API', 'Options API'],
+        items: ['Vue 3', 'Nuxt 4', 'Pinia', 'Vue Router', 'Composition API', 'React', 'Next.js', 'Vue 2', 'Vuex'],
+    },
+    {
+        labelKey: 'Skill.SkillList.mobile',
+        icon: 'fa-solid fa-mobile-screen',
+        items: ['Flutter', 'Dart', 'Riverpod', 'iOS / Android', 'Windows / macOS', 'FCM', 'App Store / Google Play'],
+    },
+    {
+        labelKey: 'Skill.SkillList.ai',
+        icon: 'fa-solid fa-robot',
+        items: ['Claude Code', 'Codex', 'MCP', 'LLM Integration', 'SSE Streaming', 'Agent UX'],
     },
     {
         labelKey: 'Skill.SkillList.languages',
         icon: 'fa-solid fa-code',
-        items: ['JavaScript (ES6+)', 'TypeScript'],
+        items: ['TypeScript', 'JavaScript (ES6+)', 'Dart', 'Go', 'C#', 'C++'],
+    },
+    {
+        labelKey: 'Skill.SkillList.testing',
+        icon: 'fa-solid fa-vial-circle-check',
+        items: ['Vitest', 'Playwright E2E', 'Flutter Test', 'Code Review', 'Sentry'],
+    },
+    {
+        labelKey: 'Skill.SkillList.design',
+        icon: 'fa-solid fa-swatchbook',
+        items: ['Design Token', 'Style Dictionary', 'WCAG', 'Component Library', 'Dark Mode'],
     },
     {
         labelKey: 'Skill.SkillList.frontendDev',
@@ -61,7 +81,7 @@ const groups = [
     {
         labelKey: 'Skill.SkillList.otherFrontend',
         icon: 'fa-solid fa-shapes',
-        items: ['jQuery', 'React', 'Angular', 'Flutter'],
+        items: ['Angular', 'jQuery', 'Google OAuth', 'Stripe', 'i18n'],
     },
     {
         labelKey: 'Skill.SkillList.backend',

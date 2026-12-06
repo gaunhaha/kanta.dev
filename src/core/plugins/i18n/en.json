@@ -6,7 +6,7 @@
             "role": "Senior Frontend Engineer",
             "line1": "Most products reach 80%",
             "line2": "I focus on the last 20%",
-            "tagline": "Senior frontend engineer at Momentx. I break abstract or complex requirements into clear architecture and actionable plans, then keep refining structure, performance and interaction until a product goes from usable to excellent.",
+            "tagline": "Senior frontend engineer at MomentX, owning the frontend of four products single-handedly. I recently shipped Hive — a cross-platform AI collaboration app I built from scratch — to the App Store and Google Play, and keep releasing updates. I turn complex requirements into clear architecture, then polish performance and interaction until a product goes from usable to excellent.",
             "ctaWork": "View my work",
             "ctaContact": "Get in touch",
             "scroll": "Scroll"
@@ -17,21 +17,21 @@
             "text1": "I graduated in **mechanical engineering**, where I first met **C++** and studied **automation** and **IoT**. Compared with mechanical or electronic work, I fell for **programming**. I love building a complete system from scratch, one step at a time, and the satisfaction that brings. As Hayao Miyazaki put it: \"The important things in life are often troublesome. If we lived in a world without troubles, even 'troubles' would become enviable.\" To me, programming feels like **solving puzzles** — full of challenge and delight.",
             "text2": "I care about **code quality** — **cleanliness**, **readability** and **maintainability** — and keep exploring how the field evolves. In development I am good at **grasping requirements quickly**, breaking abstract or complex problems into **clear logical architecture** and **actionable strategy**, so projects stay on schedule.",
             "text3": "On a team I **listen** and **synthesise** different viewpoints, using **structured thinking** and **clear communication** to help everyone focus on the core problem and land solutions that are both **practical** and **extensible**. I believe good working culture comes from clear **architecture** and a sustainable **development rhythm**.",
-            "text4": "I work fluently with **AI agents** and **integrate them into real workflows**, so **speed** and **quality** rise together instead of trading off against each other. Just as importantly, I help teams **adopt that workflow** — turning hands-on practice into a repeatable **way of working**, so AI becomes a lift for the **whole team** rather than one person's shortcut.",
+            "text4": "I treat **AI agents** as teammates, not autocomplete: they read requirements, sweep messages, boards and issues into a to-do list, implement and verify their own work, and then a **second model cross-reviews the code**. Project knowledge and hard-won lessons live in **persistent memory and conventions**, so any new session picks up exactly where the last one stopped. That **workflow** is how I run the frontend of four products alone, with **5,800+ commits**, and shipped an app to **both app stores** — raising speed and quality together instead of trading one for the other.",
             "text5": "Most products get to **80%**; what really separates them is the final **20%** of detail and experience. I keep polishing **architecture**, **performance** and **interaction** until a product feels smoother, more intuitive and more professional — taking it from \"usable\" to \"**excellent**\"."
         },
         "Stats": {
             "years": "Years building",
             "projects": "Shipped projects",
-            "stacks": "Core technologies",
-            "langs": "Languages spoken"
+            "commits": "Commits at MomentX",
+            "tests": "Automated test cases"
         },
         "Sections": {
             "aboutEyebrow": "About",
             "aboutTitle": "Who I am, and how I work",
             "focusEyebrow": "Focus",
-            "focusTitle": "What I have been building",
-            "focusDesc": "Sole frontend engineer at Momentx, owning architecture and core development across these three product lines.",
+            "focusTitle": "Products I am building",
+            "focusDesc": "Sole frontend engineer at MomentX — from architecture, development and testing all the way to release.",
             "stackEyebrow": "Stack",
             "stackTitle": "What this site is built with",
             "stackDesc": "This site is a portfolio piece in itself: a hand-rolled design system, scroll choreography and full bilingual support.",
@@ -39,25 +39,52 @@
             "contactEyebrow": "Contact",
             "contactTitle": "Got something in mind? Let us talk.",
             "contactDesc": "Freelance work, full-time roles, or just a good technical conversation — my inbox is open.",
-            "contactCta": "Send me an email"
+            "contactCta": "Send me an email",
+            "nowEyebrow": "Now",
+            "nowTitle": "What I shipped lately",
+            "nowDesc": "A few milestones from 2026."
         },
         "Focus": {
             "1": {
-                "title": "AI Agent SaaS platform",
-                "text": "A SaaS platform for customisable AI agents built with Vue 3, Nuxt.js and TypeScript — agent / prompt / memory management, multi-model LLM integration, SSE streaming, Stripe subscriptions and multi-tenant permissions."
+                "title": "Hive — cross-platform AI collaboration app",
+                "text": "Built in Flutter: chat, canvas whiteboard, notebooks and project boards, shipped from one codebase to iOS / Android / Windows / macOS / Web, and live on the App Store and Google Play."
             },
             "2": {
-                "title": "Cross-platform AI collaboration app",
-                "text": "A Flutter app combining chat and canvas across iOS, Android, macOS, Windows and Web, with context-aware AI responses and real-time multi-user collaboration."
+                "title": "Xsenal — AI agent SaaS platform",
+                "text": "Nuxt 4 + TypeScript, letting companies build their own AI agents: SSE streaming chat, tool approvals, a central skill marketplace, versioning and Stripe billing, with Vitest and Playwright E2E in CI."
             },
             "3": {
-                "title": "Frontend architecture & performance",
-                "text": "Led a React → Vue 3 + Nuxt rewrite, introduced SSR and SEO optimisation, and built CI/CD pipelines covering unit tests and Playwright E2E."
+                "title": "Design system × AI workflow",
+                "text": "Cross-product design tokens and a component library, plus an AI-agent-driven development loop (implementation, cross-model code review, working memory) that keeps quality and pace high across products."
             }
         },
         "Stack": {
             "title": "Stack",
             "text": "This is a website built with the following technologies:"
+        },
+        "Now": {
+            "1": {
+                "date": "2026/11",
+                "title": "Hive is live on the App Store and Google Play",
+                "text": "The cross-platform AI collaboration app I built from scratch is now on both stores. I set up the GitHub Actions release pipeline (iOS straight to TestFlight, Android AAB builds), handled store review, payment policy and data-safety disclosures, and keep shipping new versions (currently v1.0.10)."
+            },
+            "2": {
+                "date": "2026/11",
+                "title": "One-click Hive × Xsenal onboarding",
+                "text": "Connected the company's two product lines: the last step of creating a Hive workspace links it to the Xsenal AI agent platform, and an agent-first welcome gets new users working within their first minute."
+            },
+            "3": {
+                "date": "2026/10",
+                "title": "Replacing Notion with Hive notebooks",
+                "text": "Added properties and tags, table queries, access control, attachments, trash and restore, and Markdown paste to notebooks, and embedded pages in the canvas — so team docs and agent output live in one place."
+            },
+            "4": {
+                "date": "2026/09",
+                "title": "One design system for four products",
+                "text": "With no dedicated designer, I led the MomentX design tokens: one source generates CSS, Tailwind and Flutter constants, CI checks WCAG contrast, and all four frontends were migrated in phases."
+            },
+            "appStore": "App Store",
+            "googlePlay": "Google Play"
         }
     },
     "Language": {
@@ -89,7 +116,11 @@
             "database": "Databases",
             "tracking": "Analytics",
             "languageAbility": "Languages",
-            "languageAbilityText": "Chinese (native) · Japanese (fluent, JLPT N2) · English (intermediate)"
+            "languageAbilityText": "Chinese (native) · Japanese (fluent, JLPT N2) · English (intermediate)",
+            "mobile": "Cross-platform apps",
+            "ai": "AI & agent development",
+            "testing": "Testing & quality",
+            "design": "Design systems"
         },
         "WorkExperience": {
             "0": {
@@ -102,41 +133,51 @@
             },
             "1": {
                 "position": "Senior Frontend Engineer",
-                "company": "Momentx",
+                "company": "MomentX",
                 "period": "2025/5 - Present",
                 "location": "Da-an, Taipei",
-                "intro": "A 1–30 person software company. Sole frontend engineer, owning frontend architecture, core development and CI/CD across several products.",
+                "intro": "AI startup, 1–30 people. Sole frontend engineer, owning frontend architecture, development, testing and releases for four products — Hive, Xsenal, Xsenal Chat and the corporate site — with 5,800+ commits so far.",
                 "projectsTitle": "Projects",
                 "p1": {
-                    "title": "AI Agent SaaS platform (Nuxt.js / TypeScript)",
-                    "item1": "Built a SaaS platform for customisable AI agents, owning frontend architecture and core features",
-                    "item2": "Vue 3 + Nuxt.js + TypeScript + Pinia, deployed on Vercel, with CI/CD covering unit tests and Playwright E2E",
-                    "item3": "Implemented agent / prompt / memory management, multi-model LLM integration and streaming responses (SSE)",
-                    "item4": "Integrated Google OAuth, Stripe subscriptions, webhooks and multi-tenant permission control",
-                    "item5": "Designed the workspace architecture and large dynamic forms; led the React → Vue 3 + Nuxt rewrite"
+                    "title": "Hive — AI collaboration app (Flutter · live on the App Store / Google Play)",
+                    "item1": "Built from scratch an AI collaboration app combining chat, a canvas whiteboard, Notion-style notebooks and project boards, shipped from one codebase to iOS / Android / Windows / macOS / Web",
+                    "item2": "Launched on the App Store and Google Play in Nov 2026 — handling store review, payment policies and data-safety disclosures — and keep shipping updates (currently v1.0.10)",
+                    "item3": "One-click releases on GitHub Actions: iOS uploads to TestFlight without a Mac, Android builds AABs, build numbers derive from the commit count; plus a Windows installer with auto-update",
+                    "item4": "Real-time architecture: WebSocket heartbeats that survive background throttling, sleep/wake reconnection with gap back-fill; chat with mentions, reactions, editing, pins, offline cache and drafts",
+                    "item5": "Agent UX: tool-approval cards, run status and an agent-first onboarding; co-designed API contracts with the backend and Agent Core teams",
+                    "item6": "Riverpod state management, ~390k lines of Dart, 650 test files / 5,600+ test cases, 2,500+ personal commits"
                 },
                 "p2": {
-                    "title": "AI collaboration tool — Chat + Canvas (Flutter)",
-                    "item1": "Built a cross-platform AI collaboration app (iOS / Android / macOS / Windows / Web)",
-                    "item2": "Combined chat and canvas with context-aware AI responses and real-time multi-user collaboration",
-                    "item3": "Integrated FCM push notifications; ran on-device testing across platforms and shipped the web build"
+                    "title": "Xsenal — AI agent SaaS platform (Nuxt 4 / TypeScript)",
+                    "item1": "Built a SaaS platform for companies to create their own AI agents, owning frontend architecture and core features with 2,700+ commits; led the React → Vue 3 + Nuxt rewrite",
+                    "item2": "Agent chat: SSE streaming, tool-call step cards, question and approval cards, message queueing, per-session state across switches",
+                    "item3": "Central skill marketplace: the full import → review → install → trial run → approval flow, two-layer credential binding and organisation OAuth",
+                    "item4": "Agent versioning, usage analytics, Google OAuth, Stripe subscriptions and multi-tenant permissions",
+                    "item5": "CI with Vitest unit tests and Playwright E2E, Sentry monitoring, deployed on Vercel"
                 },
                 "p3": {
-                    "title": "Corporate site SEO optimisation (Next.js)",
-                    "item1": "Introduced an SSR architecture, improving meta tags, structured data and Lighthouse scores",
-                    "item2": "Supported product funnels and marketing page development"
+                    "title": "MomentX Design System (Style Dictionary)",
+                    "item1": "With no dedicated designer, led a unified visual language for four products: one base token set generating CSS, a Tailwind 4 theme, a Nuxt UI bridge and Flutter constants",
+                    "item2": "CI checks WCAG contrast and output consistency; built 29 shared components, brand assets and design guidelines",
+                    "item3": "Migrated all four frontends in phases, with a baseline script blocking new hard-coded colours; cut Xsenal's hard-coded dark-mode styles from 958 to 236"
                 },
                 "p4": {
+                    "title": "Corporate website (Next.js)",
+                    "item1": "Introduced SSR and improved meta tags, structured data and Lighthouse scores, supporting product funnels and marketing pages",
+                    "item2": "Waitlist flow (pick a product → email code → create account) and the account-deletion page required for app store listings"
+                },
+                "teamRoleTitle": "Role in the team",
+                "teamRole": {
+                    "item1": "Sole frontend engineer for four products — architecture, development, testing, CI/CD and app releases",
+                    "item2": "Also own UI/UX and design-system decisions, working directly with leadership, backend and the Agent Core team on product planning",
+                    "item3": "Fix frontend issues on the spot; for backend dependencies, file issues with repro steps and contract proposals and follow them through to release",
+                    "item4": "Brought AI agents (Claude Code, Codex) into daily development: requirement breakdown, implementation, cross-model code review and project memory across sessions"
+                },
+                "p5": {
                     "title": "Internal project management system (Golang + Vue, full-stack)",
                     "item1": "Golang RESTful API + Vue 3 SPA on a decoupled architecture",
                     "item2": "Owned frontend architecture, core development and real-time data sync",
                     "item3": "Set up CI/CD pipelines and led technology selection and code review"
-                },
-                "teamRoleTitle": "Role in the team",
-                "teamRole": {
-                    "item1": "Sole frontend engineer across multiple projects — architecture, development and CI/CD",
-                    "item2": "Partnered with PM, designers and backend on product planning and delivery",
-                    "item3": "Contributed to technology selection, architecture design and code review"
                 }
             },
             "2": {
@@ -259,14 +300,26 @@
         },
         "Project": {
             "1": {
-                "title": "Momentx corporate site",
-                "text": "SEO optimisation with Next.js and an SSR architecture — improving meta tags, structured data and Lighthouse scores, and supporting product funnels and marketing pages."
+                "title": "Hive — cross-platform AI collaboration app",
+                "text": "Chat, whiteboard, notebooks and project boards in one app, shipped from a single Flutter codebase to five platforms. Live on the App Store and Google Play since Nov 2026, with ongoing releases."
             },
             "2": {
+                "title": "Xsenal — AI agent SaaS platform",
+                "text": "A platform for companies to build their own AI agents: streaming chat, tool approvals, a central skill marketplace, versioning and billing, with Playwright E2E in CI."
+            },
+            "3": {
+                "title": "MomentX Design System",
+                "text": "One token source unifying four products, generating CSS / Tailwind / Flutter, with CI-enforced WCAG contrast and 29 shared components."
+            },
+            "4": {
+                "title": "MomentX corporate website",
+                "text": "Next.js with SSR, improved meta tags, structured data and Lighthouse scores, plus product funnels and marketing pages."
+            },
+            "5": {
                 "title": "New Taipei City tourism rewards campaign",
                 "text": "Implemented five-language switching (Chinese, English, Japanese, Korean, Thai) with i18n, plus responsive design for a better user experience."
             },
-            "3": {
+            "6": {
                 "title": "Create Intelligence corporate site",
                 "text": "Owned site design and markup with responsive layout and solid UI/UX; raised the Lighthouse SEO score from 60 to over 90, and introduced GTM and GA tracking for the SPA."
             },
@@ -283,7 +336,8 @@
                 "8": "Expense tracking app",
                 "9": "Parking lot admin",
                 "10": "IoT vending machine"
-            }
+            },
+            "live": "Live"
         },
         "SideProject": {
             "1": {

@@ -1,5 +1,5 @@
 <template>
-    <span ref="el">{{ display }}{{ suffix }}</span>
+    <span ref="el">{{ display.toLocaleString('en-US') }}{{ suffix }}</span>
 </template>
 
 <script setup lang="ts">

@@ -64,7 +64,7 @@ const brief = (job: string, p: string, link?: { href: string; id?: string }): En
 })
 
 export const jobs: Job[] = [
-    // Momentx — 資深前端工程師
+    // MomentX — 資深前端工程師
     {
         key: '1',
         current: true,
@@ -73,18 +73,25 @@ export const jobs: Job[] = [
             {
                 headingKey: `${B}.1.projectsTitle`,
                 entries: [
-                    project('1', 'p1', 5),
-                    project('1', 'p2', 3),
-                    project('1', 'p3', 2, {
+                    project('1', 'p1', 6, {
+                        href: 'https://apps.apple.com/app/id6768512953',
+                        id: 'work-experience-hive-button',
+                    }),
+                    project('1', 'p2', 5, {
+                        href: 'https://xsenal.momentx.ai/',
+                        id: 'work-experience-xsenal-button',
+                    }),
+                    project('1', 'p3', 3),
+                    project('1', 'p4', 2, {
                         href: 'https://www.momentx.ai/',
                         id: 'work-experience-momentx-button',
                     }),
-                    project('1', 'p4', 3),
+                    project('1', 'p5', 3),
                 ],
             },
             {
                 headingKey: `${B}.1.teamRoleTitle`,
-                entries: [{ texts: seq(`${B}.1.teamRole.item`, 3) }],
+                entries: [{ texts: seq(`${B}.1.teamRole.item`, 4) }],
             },
         ],
     },

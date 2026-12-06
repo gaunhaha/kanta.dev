@@ -6,7 +6,7 @@
             "role": "資深前端工程師",
             "line1": "多數產品能做到 80%",
             "line2": "我專注在最後的 20%",
-            "tagline": "Momentx 資深前端工程師。擅長把抽象或複雜的需求拆解成清晰的架構與可執行策略，並從架構、效能與互動層面持續打磨，讓產品從「可用」變成「優秀」。",
+            "tagline": "MomentX 資深前端工程師，一人負責四個產品的前端。最近把從零開發的跨平台 AI 協作 App「Hive」上架 App Store 與 Google Play，並持續發版迭代。擅長把複雜需求拆成清晰架構，再從效能與互動細節打磨，讓產品從「可用」變成「優秀」。",
             "ctaWork": "看我的經歷",
             "ctaContact": "聊聊合作",
             "scroll": "往下捲動"
@@ -17,21 +17,21 @@
             "text1": "我是一名**機械系**畢業生，在大學期間接觸了程式語言 **C++**，並學習了**自動化**與**物聯網**技術。相比於機械或電子領域，我對於**寫程式**更情有獨鍾。我享受從零開始，一步一腳印地構建出一個完整系統的成就感。正如宮崎駿所言：「世上重要的事情，大都是很麻煩的。如果生活在一個沒有麻煩的世界裡，那麼『麻煩』也會變得讓人羨慕。」我感覺寫程式時的思考過程猶如**解謎**和**拼圖**，充滿了挑戰與樂趣。",
             "text2": "我重視**程式品質**，包含程式碼的**整潔性**、**可讀性**與**可維護性**，並持續關注技術演進，保持對新技術的探索與學習能力。在開發過程中，我擅長**快速掌握需求**，將抽象或複雜的問題拆解為**清晰的邏輯架構**與**可執行策略**，確保專案能依照預定時程穩定推進。",
             "text3": "在團隊合作上，我習慣**傾聽**並**整合**不同觀點，透過**結構化思考**與**清晰溝通**協助團隊聚焦問題核心，提出具**可行性**與**延展性**的技術方案。我相信良好的工作文化來自清楚的**架構設計**與可持續的**開發節奏**，而這也是我在專案中始終堅持的原則。",
-            "text4": "我擅長運用 **AI Agent** 進行開發，並將它**整合進實際的工作流程**中，讓**開發效率**與**產出品質**同時提升，而不是彼此妥協。更重要的是，我也擅長帶著團隊**導入這套流程**，把個人的使用經驗整理成可複製的**工作方法**，讓 AI 從一個人的加速器，變成**整個團隊的水準提升**。",
+            "text4": "我把 **AI Agent** 當成團隊成員，而不只是自動補完：讓它讀需求、巡查訊息／看板／issue 整理待辦、實作並自我驗證，再用**另一個模型交叉 Code Review**；專案知識與踩過的坑寫成**可延續的記憶與規範**，任何新的工作階段都能無縫接手。靠這套**工作流程**，我一個人撐起四個產品的前端、累積 **5,800+ 次 commit**，並把 App 送上**雙平台商店**——速度與品質同時提升，而不是互相妥協。",
             "text5": "多數產品能完成 **80%**，但真正拉開差距的是最後 **20%** 的細節與體驗。我習慣從**架構**、**效能**與**互動**層面持續打磨產品，使其更流暢、更直覺，也更具專業質感。對我而言，工作不只是完成需求，而是將產品從「可用」提升到「**優秀**」。"
         },
         "Stats": {
             "years": "年開發經驗",
             "projects": "個上線專案",
-            "stacks": "種主力技術",
-            "langs": "種語言溝通"
+            "commits": "次 commit（MomentX）",
+            "tests": "個自動化測試案例"
         },
         "Sections": {
             "aboutEyebrow": "關於我",
             "aboutTitle": "我是誰，以及我怎麼工作",
             "focusEyebrow": "專注領域",
-            "focusTitle": "我最近在做的事",
-            "focusDesc": "在 Momentx 擔任唯一前端工程師，負責這三條產品線的架構設計與核心開發。",
+            "focusTitle": "我正在打造的產品",
+            "focusDesc": "在 MomentX 擔任唯一前端工程師，從架構、開發、測試一路負責到發版上線。",
             "stackEyebrow": "技術堆疊",
             "stackTitle": "打造這個網站的技術",
             "stackDesc": "這個網站本身就是一份作品：完全手刻的設計系統、捲動動畫與雙語切換。",
@@ -39,25 +39,52 @@
             "contactEyebrow": "聯絡",
             "contactTitle": "有想法嗎？我們聊聊。",
             "contactDesc": "不論是接案、全職機會，或只是想討論技術，都歡迎寄信給我。",
-            "contactCta": "寄信給我"
+            "contactCta": "寄信給我",
+            "nowEyebrow": "近況",
+            "nowTitle": "我最近完成的事",
+            "nowDesc": "2026 年的幾個里程碑。"
         },
         "Focus": {
             "1": {
-                "title": "AI Agent SaaS 平台",
-                "text": "Vue 3 + Nuxt.js + TypeScript 打造可自訂 AI Agent 的 SaaS 平台，實作 Agent / Prompt / Memory 管理、LLM 多模型串接與 SSE 串流回應，並整合 Stripe 訂閱制與多租戶權限控管。"
+                "title": "Hive — 跨平台 AI 協作 App",
+                "text": "Flutter 打造，結合聊天、白板、筆記本與專案看板，一套程式碼交付 iOS / Android / Windows / macOS / Web，已上架 App Store 與 Google Play。"
             },
             "2": {
-                "title": "跨平台 AI 協作 App",
-                "text": "以 Flutter 開發結合 Chat 與 Canvas 的協作工具，支援 iOS / Android / macOS / Windows / Web 五個平台，具備 context-aware 回應與多人即時協作。"
+                "title": "Xsenal — AI Agent SaaS 平台",
+                "text": "Nuxt 4 + TypeScript，讓企業自訂 AI Agent：SSE 串流對話、工具審批、中央技能市集、版本管理與 Stripe 訂閱，CI 含 Vitest 與 Playwright E2E。"
             },
             "3": {
-                "title": "前端架構與效能",
-                "text": "主導 React → Vue 3 + Nuxt 重構，建立 SSR 架構與 SEO 優化，並建置含 Unit Test 與 Playwright E2E 的 CI/CD 流程。"
+                "title": "設計系統 × AI 工作流程",
+                "text": "跨產品 Design Token 與元件庫，加上以 AI Agent 為核心的開發流程（實作、交叉 Code Review、工作記憶），讓一個人也能維持多產品的品質與節奏。"
             }
         },
         "Stack": {
             "title": "堆疊",
             "text": "這是一個由以下技術堆疊而成的網站："
+        },
+        "Now": {
+            "1": {
+                "date": "2026/11",
+                "title": "Hive 上架 App Store 與 Google Play",
+                "text": "從零開發的跨平台 AI 協作 App 正式上架雙平台商店。自建 GitHub Actions 發版流程（iOS 自動上傳 TestFlight、Android 產出 AAB），處理商店審核、付款政策與資料安全揭露，上架後持續發佈新版本（目前 v1.0.10）。"
+            },
+            "2": {
+                "date": "2026/11",
+                "title": "Hive × Xsenal 一鍵開通",
+                "text": "打通公司兩條產品線：Hive 建立組織的最後一步即可連接 Xsenal AI Agent 平台，Agent 主動開場的新手引導讓使用者第一分鐘就能開始用。"
+            },
+            "3": {
+                "date": "2026/10",
+                "title": "用 Hive 筆記本取代 Notion",
+                "text": "為筆記本補齊屬性與標籤、表格查詢、存取權限、附件、資源回收筒與 Markdown 貼上，並嵌入畫布白板，讓團隊文件與 Agent 產出都留在同一個地方。"
+            },
+            "4": {
+                "date": "2026/09",
+                "title": "統一四個產品的設計系統",
+                "text": "公司沒有專職設計師，我主導建立 MomentX Design Token：一份 token 產出 CSS、Tailwind、Flutter 常數，CI 自動檢查 WCAG 對比度，並分階段完成四個前端的遷移。"
+            },
+            "appStore": "App Store",
+            "googlePlay": "Google Play"
         }
     },
     "Language": {
@@ -89,7 +116,11 @@
             "database": "資料庫",
             "tracking": "網站追蹤",
             "languageAbility": "語言能力",
-            "languageAbilityText": "中文（母語）、日文（精通．JLPT N2）、英文（中等）"
+            "languageAbilityText": "中文（母語）、日文（精通．JLPT N2）、英文（中等）",
+            "mobile": "跨平台 App",
+            "ai": "AI 與 Agent 開發",
+            "testing": "測試與品質",
+            "design": "設計系統"
         },
         "WorkExperience": {
             "0": {
@@ -102,41 +133,51 @@
             },
             "1": {
                 "position": "資深前端工程師",
-                "company": "Momentx",
+                "company": "MomentX",
                 "period": "2025/5 - 現在",
                 "location": "台北市大安區",
-                "intro": "其它軟體及網路相關業，1～30 人團隊。擔任唯一前端工程師，負責多個產品的前端架構設計、核心開發與 CI/CD 部署。",
+                "intro": "AI 新創，1～30 人團隊。擔任唯一前端工程師，一人負責 Hive、Xsenal、Xsenal Chat 與官網四個產品的前端架構、開發、測試與發版；加入至今累積 5,800+ 次 commit。",
                 "projectsTitle": "負責專案",
                 "p1": {
-                    "title": "AI Agent SaaS 平台（Nuxt.js / TypeScript）",
-                    "item1": "打造可自訂 AI Agent 的 SaaS 平台，負責前端架構與核心功能開發",
-                    "item2": "Vue 3 + Nuxt.js + TypeScript + Pinia，部署於 Vercel，CI/CD 含 Unit Test 與 Playwright E2E",
-                    "item3": "實作 Agent / Prompt / Memory 管理、LLM 多模型串接、Streaming 即時回應（SSE）",
-                    "item4": "整合 Google OAuth、Stripe 訂閱制、Webhook 與多租戶權限控管",
-                    "item5": "設計 Workspace 架構與大型動態表單，主導 React → Vue 3 + Nuxt 重構"
+                    "title": "Hive — AI 協作 App（Flutter．已上架 App Store / Google Play）",
+                    "item1": "從零打造結合聊天、畫布白板、Notion 式筆記本與專案看板的 AI 協作 App，一套程式碼交付 iOS / Android / Windows / macOS / Web",
+                    "item2": "2026/11 上架 App Store 與 Google Play，處理商店審核、付款政策與資料安全揭露，上架後持續發版迭代（目前 v1.0.10）",
+                    "item3": "以 GitHub Actions 建立一鍵發版：iOS 免 Mac 自動上傳 TestFlight、Android 產出 AAB、build number 依 commit 數自動遞增；另做 Windows 安裝包與自動更新",
+                    "item4": "即時通訊架構：WebSocket 心跳抵抗背景節流、睡眠喚醒自動重連並補資料；聊天支援 @提及、表情反應、訊息編輯、置頂、離線快取與草稿保存",
+                    "item5": "Agent 互動體驗：工具審批卡、執行狀態、Agent 主動開場的新手引導；與後端、Agent Core 團隊共同制定 API 契約",
+                    "item6": "Riverpod 狀態管理、約 39 萬行 Dart、650 個測試檔／5,600+ 測試案例，個人累計 2,500+ commits"
                 },
                 "p2": {
-                    "title": "AI 協作工具 Chat + Canvas（Flutter）",
-                    "item1": "開發跨平台 AI 協作 App（iOS / Android / macOS / Windows / Web）",
-                    "item2": "結合 Chat 與 Canvas，支援 AI context-aware 回應與多人協作",
-                    "item3": "串接 FCM 推播，完成多平台實機測試與 Web 部署"
+                    "title": "Xsenal — AI Agent SaaS 平台（Nuxt 4 / TypeScript）",
+                    "item1": "打造企業可自訂 AI Agent 的 SaaS 平台，負責前端架構與核心功能，個人累計 2,700+ commits；主導 React → Vue 3 + Nuxt 重構",
+                    "item2": "Agent 對話：SSE 串流回應、工具呼叫步驟卡、問題卡與審批卡、訊息佇列、多 session 切換保留狀態",
+                    "item3": "中央技能市集：匯入 → 審核 → 安裝 → 試跑 → 審批的完整流程，憑證兩層綁定與組織 OAuth",
+                    "item4": "Agent 版本管理、使用量統計、Google OAuth、Stripe 訂閱與多租戶權限控管",
+                    "item5": "CI 含 Vitest 單元測試與 Playwright E2E，Sentry 錯誤監控，部署於 Vercel"
                 },
                 "p3": {
-                    "title": "官方網站 SEO 優化（Next.js）",
-                    "item1": "建立 SSR 架構，優化 Meta、結構化資料與 Lighthouse 分數",
-                    "item2": "支援產品導流與行銷頁面開發"
+                    "title": "MomentX Design System（Style Dictionary）",
+                    "item1": "公司沒有專職設計師，主導統一四個產品的視覺語言：一份 base token 產出 CSS、Tailwind 4 主題、Nuxt UI 橋接與 Flutter 常數",
+                    "item2": "CI 自動檢查 WCAG 對比度與產出物一致性；建立 29 個共用元件、品牌素材與設計準則",
+                    "item3": "分階段遷移四個前端，以基準線腳本擋住新增的寫死顏色；Xsenal 寫死的深色樣式由 958 處降到 236 處"
                 },
                 "p4": {
+                    "title": "官方網站（Next.js）",
+                    "item1": "建立 SSR 架構，優化 Meta、結構化資料與 Lighthouse 分數，支援產品導流與行銷頁面",
+                    "item2": "候補名單流程（選產品 → Email 驗證碼 → 建立帳號），以及 App 上架所需的帳號刪除頁"
+                },
+                "teamRoleTitle": "團隊角色",
+                "teamRole": {
+                    "item1": "唯一前端工程師，一人負責四個產品的架構、開發、測試、CI/CD 與 App 發版",
+                    "item2": "兼任 UI / UX 與設計系統決策，直接與老闆、後端與 Agent Core 團隊協作產品規劃",
+                    "item3": "前端能修的問題當場修；需要後端配合的，整理成附重現步驟與契約建議的 issue，一路追蹤到上線",
+                    "item4": "將 AI Agent（Claude Code、Codex）導入日常開發：需求拆解、實作、交叉 Code Review 與跨工作階段的專案記憶"
+                },
+                "p5": {
                     "title": "公司內部專案管理系統（Golang + Vue．全端）",
                     "item1": "Golang RESTful API + Vue 3 SPA，前後端分離架構",
                     "item2": "負責前端架構規劃、核心開發與即時資料同步",
                     "item3": "建置 CI/CD 流程，主導技術選型與 Code Review"
-                },
-                "teamRoleTitle": "團隊角色",
-                "teamRole": {
-                    "item1": "唯一前端工程師，負責多專案架構設計、開發與 CI/CD 部署",
-                    "item2": "與 PM、設計師、後端協作產品規劃與落地",
-                    "item3": "參與技術選型、架構設計與 Code Review"
                 }
             },
             "2": {
@@ -259,16 +300,28 @@
         },
         "Project": {
             "1": {
-                "title": "Momentx 公司官網",
-                "text": "SEO 優化（Next.js）與 SSR 架構，優化 Meta、結構化資料與 Lighthouse 分數，並支援產品導流與行銷頁面開發。"
+                "title": "Hive — 跨平台 AI 協作 App",
+                "text": "聊天、白板、筆記本與專案看板整合在一個 App，Flutter 一套程式碼交付五個平台。2026/11 上架 App Store 與 Google Play，持續發版中。"
             },
             "2": {
+                "title": "Xsenal — AI Agent SaaS 平台",
+                "text": "企業自訂 AI Agent 的平台：串流對話、工具審批、中央技能市集、版本管理與訂閱計費，CI 含 Playwright E2E。"
+            },
+            "3": {
+                "title": "MomentX Design System",
+                "text": "一份 token 統一四個產品的視覺語言，自動產出 CSS / Tailwind / Flutter，CI 檢查 WCAG 對比度，附 29 個共用元件。"
+            },
+            "4": {
+                "title": "MomentX 公司官網",
+                "text": "Next.js SSR 架構，優化 Meta、結構化資料與 Lighthouse 分數，並支援產品導流與行銷頁面開發。"
+            },
+            "5": {
                 "title": "新北市觀光旅遊集點活動網站",
                 "text": "使用 i18n 實作中、英、日、韓、泰五種語言切換，並支援 RWD 響應式設計，提升使用者體驗。"
             },
-            "3": {
+            "6": {
                 "title": "創造智能官網",
-                "text": "負責網站設計與切版，確保響應式排版與良好的 UI / UX，並透過 SEO 優化將 Lighthouse SEO 分數從 60 分提升至 90 分以上；針對 SPA 導入 GTM、GA 追蹤使用者操作。"
+                "text": "負責網站設計與切版，透過 SEO 優化將 Lighthouse SEO 分數從 60 分提升至 90 分以上；針對 SPA 導入 GTM、GA 追蹤使用者操作。"
             },
             "title": "專案成就",
             "otherTitle": "接案專案",
@@ -283,7 +336,8 @@
                 "8": "記帳 App",
                 "9": "停車場後台",
                 "10": "IoT 自動販賣機"
-            }
+            },
+            "live": "已上架"
         },
         "SideProject": {
             "1": {
