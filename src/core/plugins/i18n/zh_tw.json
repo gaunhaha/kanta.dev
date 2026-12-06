@@ -66,7 +66,7 @@
             "1": {
                 "date": "2026/11",
                 "title": "Hive 上架 App Store 與 Google Play",
-                "text": "從零開發的跨平台 AI 協作 App 正式上架雙平台商店。自建 GitHub Actions 發版流程（iOS 自動上傳 TestFlight、Android 產出 AAB），處理商店審核、付款政策與資料安全揭露，上架後持續發佈新版本（目前 v1.0.10）。"
+                "text": "從零開發的跨平台 AI 協作 App 正式上架雙平台商店。自建 GitHub Actions 發版流程（iOS 自動上傳 TestFlight、Android 產出 AAB），處理商店審核、付款政策與資料安全揭露，上架後持續發佈新版本。"
             },
             "2": {
                 "date": "2026/11",
@@ -141,7 +141,7 @@
                 "p1": {
                     "title": "Hive — AI 協作 App（Flutter．已上架 App Store / Google Play）",
                     "item1": "從零打造結合聊天、畫布白板、Notion 式筆記本與專案看板的 AI 協作 App，一套程式碼交付 iOS / Android / Windows / macOS / Web",
-                    "item2": "2026/11 上架 App Store 與 Google Play，處理商店審核、付款政策與資料安全揭露，上架後持續發版迭代（目前 v1.0.10）",
+                    "item2": "2026/11 上架 App Store 與 Google Play，處理商店審核、付款政策與資料安全揭露，上架後持續發版迭代",
                     "item3": "以 GitHub Actions 建立一鍵發版：iOS 免 Mac 自動上傳 TestFlight、Android 產出 AAB、build number 依 commit 數自動遞增；另做 Windows 安裝包與自動更新",
                     "item4": "即時通訊架構：WebSocket 心跳抵抗背景節流、睡眠喚醒自動重連並補資料；聊天支援 @提及、表情反應、訊息編輯、置頂、離線快取與草稿保存",
                     "item5": "Agent 互動體驗：工具審批卡、執行狀態、Agent 主動開場的新手引導；與後端、Agent Core 團隊共同制定 API 契約",

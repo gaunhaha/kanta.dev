@@ -66,7 +66,7 @@
             "1": {
                 "date": "2026/11",
                 "title": "Hive is live on the App Store and Google Play",
-                "text": "The cross-platform AI collaboration app I built from scratch is now on both stores. I set up the GitHub Actions release pipeline (iOS straight to TestFlight, Android AAB builds), handled store review, payment policy and data-safety disclosures, and keep shipping new versions (currently v1.0.10)."
+                "text": "The cross-platform AI collaboration app I built from scratch is now on both stores. I set up the GitHub Actions release pipeline (iOS straight to TestFlight, Android AAB builds), handled store review, payment policy and data-safety disclosures, and keep shipping new versions."
             },
             "2": {
                 "date": "2026/11",
@@ -141,7 +141,7 @@
                 "p1": {
                     "title": "Hive — AI collaboration app (Flutter · live on the App Store / Google Play)",
                     "item1": "Built from scratch an AI collaboration app combining chat, a canvas whiteboard, Notion-style notebooks and project boards, shipped from one codebase to iOS / Android / Windows / macOS / Web",
-                    "item2": "Launched on the App Store and Google Play in Nov 2026 — handling store review, payment policies and data-safety disclosures — and keep shipping updates (currently v1.0.10)",
+                    "item2": "Launched on the App Store and Google Play in Nov 2026 — handling store review, payment policies and data-safety disclosures — and keep shipping updates",
                     "item3": "One-click releases on GitHub Actions: iOS uploads to TestFlight without a Mac, Android builds AABs, build numbers derive from the commit count; plus a Windows installer with auto-update",
                     "item4": "Real-time architecture: WebSocket heartbeats that survive background throttling, sleep/wake reconnection with gap back-fill; chat with mentions, reactions, editing, pins, offline cache and drafts",
                     "item5": "Agent UX: tool-approval cards, run status and an agent-first onboarding; co-designed API contracts with the backend and Agent Core teams",
