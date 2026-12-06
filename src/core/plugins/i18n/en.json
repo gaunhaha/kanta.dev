@@ -23,11 +23,11 @@
                 },
                 "2": {
                     "title": "Make complexity clear",
-                    "text": "I get to the core of a requirement quickly and break it into **clear architecture and actionable steps**, keeping team discussions structured and projects moving."
+                    "text": "I get to the core of a requirement quickly and break it into **clear architecture and actionable steps**; when other teams are involved, I file issues with repro steps and concrete proposals and follow them through to release."
                 },
                 "3": {
-                    "title": "AI as a teammate",
-                    "text": "**AI agents** implement and verify their own work, a second model cross-reviews it, and project knowledge lives in persistent memory — so one person can keep both **speed and quality**."
+                    "title": "AI builds, I own the outcome",
+                    "text": "I define requirements, make architecture calls and accept the results; **AI agents** implement and verify their own work, a second model cross-reviews it, and tests and CI gate it. My role has shifted from writing code to **designing the process and owning the outcome**."
                 },
                 "4": {
                     "title": "Own the last 20%",
