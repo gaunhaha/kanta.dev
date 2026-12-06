@@ -35,7 +35,7 @@
                     </RouterLink>
 
                     <!-- 遊戲下拉 -->
-                    <div class="relative" @mouseenter="isGamesOpen = true" @mouseleave="isGamesOpen = false">
+                    <div v-if="SHOW_GAMES_IN_NAV" class="relative" @mouseenter="isGamesOpen = true" @mouseleave="isGamesOpen = false">
                         <button
                             class="flex items-center gap-1.5 rounded-full px-4 py-2 text-sm transition-colors duration-300"
                             :class="isGamesActive ? 'text-content-strong' : 'text-content-muted hover:text-content-strong'">
@@ -140,7 +140,13 @@ const gameItems = [
     { path: '/maze-game', label: 'Menu.mazeGame', icon: 'fa-solid fa-diagram-project' },
 ];
 
-const allMobileItems = [...navItems, ...gameItems];
+/**
+ * 遊戲頁不放在導覽列，只有知道網址的人進得去（/whack-a-mole、/maze-game）。
+ * 路由仍保留；要重新公開改成 true 即可。
+ */
+const SHOW_GAMES_IN_NAV = false;
+
+const allMobileItems = SHOW_GAMES_IN_NAV ? [...navItems, ...gameItems] : navItems;
 
 // 往下捲時收起導覽列，往上捲立刻回來
 const isHidden = computed(() => scrollY.value > 220 && !isScrollingUp.value && !isMenuOpen.value);
