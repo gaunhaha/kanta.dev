@@ -15,8 +15,9 @@
             <SkillList />
             <WorkExperience />
             <Project />
-            <OtherExperience />
-            <University />
+            <!-- 其他經歷、大學經歷暫時隱藏；要恢復就把下面兩行取消註解，並還原 import -->
+            <!-- <OtherExperience /> -->
+            <!-- <University /> -->
         </div>
     </div>
 </template>
@@ -26,8 +27,8 @@ import i18n from '@/core/plugins/i18n/i18n.ts';
 import SkillList from './skillList/skillList.vue';
 import WorkExperience from './workExperience/WorkExperience.vue';
 import Project from './project/Project.vue';
-import OtherExperience from './otherExperience/OtherExperience.vue';
-import University from './university/University.vue';
+// import OtherExperience from './otherExperience/OtherExperience.vue';
+// import University from './university/University.vue';
 
 const { t } = i18n.global;
 </script>

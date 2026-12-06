@@ -39,10 +39,7 @@
             "contactEyebrow": "聯絡",
             "contactTitle": "有想法嗎？我們聊聊。",
             "contactDesc": "不論是接案、全職機會，或只是想討論技術，都歡迎寄信給我。",
-            "contactCta": "寄信給我",
-            "nowEyebrow": "近況",
-            "nowTitle": "我最近完成的事",
-            "nowDesc": "2026 年的幾個里程碑。"
+            "contactCta": "寄信給我"
         },
         "Focus": {
             "1": {
@@ -62,27 +59,7 @@
             "title": "堆疊",
             "text": "這是一個由以下技術堆疊而成的網站："
         },
-        "Now": {
-            "1": {
-                "date": "2026/11",
-                "title": "Hive 上架 App Store 與 Google Play",
-                "text": "從零開發的跨平台 AI 協作 App 正式上架雙平台商店。自建 GitHub Actions 發版流程（iOS 自動上傳 TestFlight、Android 產出 AAB），處理商店審核、付款政策與資料安全揭露，上架後持續發佈新版本。"
-            },
-            "2": {
-                "date": "2026/11",
-                "title": "Hive × Xsenal 一鍵開通",
-                "text": "打通公司兩條產品線：Hive 建立組織的最後一步即可連接 Xsenal AI Agent 平台，Agent 主動開場的新手引導讓使用者第一分鐘就能開始用。"
-            },
-            "3": {
-                "date": "2026/10",
-                "title": "用 Hive 筆記本取代 Notion",
-                "text": "為筆記本補齊屬性與標籤、表格查詢、存取權限、附件、資源回收筒與 Markdown 貼上，並嵌入畫布白板，讓團隊文件與 Agent 產出都留在同一個地方。"
-            },
-            "4": {
-                "date": "2026/09",
-                "title": "統一四個產品的設計系統",
-                "text": "公司沒有專職設計師，我主導建立 MomentX Design Token：一份 token 產出 CSS、Tailwind、Flutter 常數，CI 自動檢查 WCAG 對比度，並分階段完成四個前端的遷移。"
-            },
+        "Store": {
             "appStore": "App Store",
             "googlePlay": "Google Play"
         }

@@ -39,10 +39,7 @@
             "contactEyebrow": "Contact",
             "contactTitle": "Got something in mind? Let us talk.",
             "contactDesc": "Freelance work, full-time roles, or just a good technical conversation — my inbox is open.",
-            "contactCta": "Send me an email",
-            "nowEyebrow": "Now",
-            "nowTitle": "What I shipped lately",
-            "nowDesc": "A few milestones from 2026."
+            "contactCta": "Send me an email"
         },
         "Focus": {
             "1": {
@@ -62,27 +59,7 @@
             "title": "Stack",
             "text": "This is a website built with the following technologies:"
         },
-        "Now": {
-            "1": {
-                "date": "2026/11",
-                "title": "Hive is live on the App Store and Google Play",
-                "text": "The cross-platform AI collaboration app I built from scratch is now on both stores. I set up the GitHub Actions release pipeline (iOS straight to TestFlight, Android AAB builds), handled store review, payment policy and data-safety disclosures, and keep shipping new versions."
-            },
-            "2": {
-                "date": "2026/11",
-                "title": "One-click Hive × Xsenal onboarding",
-                "text": "Connected the company's two product lines: the last step of creating a Hive workspace links it to the Xsenal AI agent platform, and an agent-first welcome gets new users working within their first minute."
-            },
-            "3": {
-                "date": "2026/10",
-                "title": "Replacing Notion with Hive notebooks",
-                "text": "Added properties and tags, table queries, access control, attachments, trash and restore, and Markdown paste to notebooks, and embedded pages in the canvas — so team docs and agent output live in one place."
-            },
-            "4": {
-                "date": "2026/09",
-                "title": "One design system for four products",
-                "text": "With no dedicated designer, I led the MomentX design tokens: one source generates CSS, Tailwind and Flutter constants, CI checks WCAG contrast, and all four frontends were migrated in phases."
-            },
+        "Store": {
             "appStore": "App Store",
             "googlePlay": "Google Play"
         }

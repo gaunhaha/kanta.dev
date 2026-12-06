@@ -97,46 +97,6 @@
             <MarqueeRow :items="marqueeItems" />
         </section>
 
-        <!-- ============ 近況 ============ -->
-        <section class="shell mt-24 md:mt-40">
-            <SectionHeading :eyebrow="t('Home.Sections.nowEyebrow')" index="01"
-                :title="t('Home.Sections.nowTitle')" :description="t('Home.Sections.nowDesc')" />
-
-            <div class="relative">
-                <span class="absolute left-[7px] top-2 bottom-2 w-px bg-hairline/10 md:left-[9px]" aria-hidden="true"></span>
-
-                <article v-for="(n, i) in nowItems" :key="n" v-reveal="{ delay: i * 60 }"
-                    class="relative pl-8 pb-8 last:pb-0 md:pl-14">
-                    <!-- 節點：最新一則會跳動 -->
-                    <span class="absolute left-0 top-1.5 flex h-[15px] w-[15px] items-center justify-center md:h-[19px] md:w-[19px]">
-                        <span v-if="i === 0"
-                            class="absolute inline-flex h-full w-full animate-pulse-ring rounded-full bg-accent"></span>
-                        <span class="relative h-2.5 w-2.5 rounded-full ring-4 ring-ink-base md:h-3 md:w-3"
-                            :class="i === 0 ? 'bg-accent' : 'bg-hairline/25'"></span>
-                    </span>
-
-                    <div class="surface-interactive p-6 md:p-8">
-                        <span class="font-mono text-xs text-accent">{{ t(`Home.Now.${n}.date`) }}</span>
-                        <h3 class="mt-3 font-display text-xl font-semibold text-content-strong">
-                            {{ t(`Home.Now.${n}.title`) }}
-                        </h3>
-                        <p class="mt-3 text-sm leading-relaxed text-content-muted">
-                            {{ t(`Home.Now.${n}.text`) }}
-                        </p>
-
-                        <div v-if="n === 1" class="mt-6 flex flex-wrap gap-2.5">
-                            <a v-for="link in storeLinks" :key="link.href" :id="link.id" :href="link.href"
-                                target="_blank" rel="noopener noreferrer"
-                                class="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-accent-contrast transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow">
-                                <i :class="link.icon"></i>
-                                {{ t(link.labelKey) }}
-                            </a>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
-
         <!-- ============ 關於我 ============ -->
         <section class="shell mt-24 md:mt-40">
             <div class="grid gap-12 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)] lg:gap-20">
@@ -164,7 +124,7 @@
 
         <!-- ============ 專注領域 ============ -->
         <section class="shell mt-28 md:mt-40">
-            <SectionHeading :eyebrow="t('Home.Sections.focusEyebrow')" index="02"
+            <SectionHeading :eyebrow="t('Home.Sections.focusEyebrow')" index="01"
                 :title="t('Home.Sections.focusTitle')" :description="t('Home.Sections.focusDesc')" />
 
             <div class="grid gap-5 md:grid-cols-3">
@@ -182,6 +142,16 @@
                         <p class="mt-3 text-sm leading-relaxed text-content-muted">
                             {{ t(`Home.Focus.${focus}.text`) }}
                         </p>
+
+                        <!-- Hive 已上架，附商店連結 -->
+                        <div v-if="focus === 1" class="mt-6 flex flex-wrap gap-2">
+                            <a v-for="link in storeLinks" :key="link.href" :id="link.id" :href="link.href"
+                                target="_blank" rel="noopener noreferrer"
+                                class="inline-flex items-center gap-2 rounded-full border border-hairline/12 px-4 py-2 text-xs font-medium text-content-strong transition-all duration-300 hover:-translate-y-0.5 hover:border-accent/40 hover:text-accent">
+                                <i :class="link.icon"></i>
+                                {{ t(link.labelKey) }}
+                            </a>
+                        </div>
                     </div>
                 </article>
             </div>
@@ -189,7 +159,7 @@
 
         <!-- ============ 技術堆疊 ============ -->
         <section class="shell mt-28 md:mt-40">
-            <SectionHeading :eyebrow="t('Home.Sections.stackEyebrow')" index="03"
+            <SectionHeading :eyebrow="t('Home.Sections.stackEyebrow')" index="02"
                 :title="t('Home.Sections.stackTitle')" :description="t('Home.Sections.stackDesc')" />
 
             <div v-reveal="{ stagger: 55 }" class="flex flex-wrap gap-2.5">
@@ -270,7 +240,6 @@ const aboutParagraphs = [
     'Home.AboutMe.text5',
 ];
 const focusItems = [1, 2, 3];
-const nowItems = [1, 2, 3, 4];
 
 const stats = [
     { value: 6, suffix: '+', label: 'Home.Stats.years' },
