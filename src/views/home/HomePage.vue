@@ -107,16 +107,24 @@
                         class="mt-5 font-display text-display-sm font-bold text-content-strong">
                         {{ t('Home.Sections.aboutTitle') }}
                     </h2>
+                    <!-- 職涯簡介：一段話交代背景，細節留給履歷頁 -->
+                    <p v-for="(para, i) in aboutLead" :key="para" v-reveal="{ delay: 140 + i * 60 }"
+                        class="mt-6 leading-[1.85] text-content-muted" v-html="formatBoldText(t(para))"></p>
                 </div>
 
-                <div class="flex flex-col gap-6">
-                    <article v-for="(para, i) in aboutParagraphs" :key="para" v-reveal="{ delay: i * 60 }"
-                        class="surface-interactive group relative p-7 md:p-9">
+                <!-- 工作原則：短標題 + 一兩句說明，方便掃讀 -->
+                <div class="grid gap-5 md:grid-cols-2">
+                    <article v-for="(n, i) in aboutPrinciples" :key="n" v-reveal="{ delay: i * 70 }"
+                        class="surface-interactive group relative p-7 md:p-8">
                         <span
-                            class="absolute left-7 top-7 font-mono text-[11px] text-content-faint transition-colors duration-300 group-hover:text-accent md:left-9 md:top-9">
+                            class="font-mono text-[11px] text-content-faint transition-colors duration-300 group-hover:text-accent">
                             0{{ i + 1 }}
                         </span>
-                        <p class="mt-8 leading-[1.85] text-content-muted" v-html="formatBoldText(t(para))"></p>
+                        <h3 class="mt-4 font-display text-lg font-semibold text-content-strong">
+                            {{ t(`Home.AboutMe.principles.${n}.title`) }}
+                        </h3>
+                        <p class="mt-3 text-sm leading-[1.85] text-content-muted"
+                            v-html="formatBoldText(t(`Home.AboutMe.principles.${n}.text`))"></p>
                     </article>
                 </div>
             </div>
@@ -232,13 +240,8 @@ const heroParallax = computed(() => {
     };
 });
 
-const aboutParagraphs = [
-    'Home.AboutMe.text1',
-    'Home.AboutMe.text2',
-    'Home.AboutMe.text3',
-    'Home.AboutMe.text4',
-    'Home.AboutMe.text5',
-];
+const aboutLead = ['Home.AboutMe.lead1', 'Home.AboutMe.lead2'];
+const aboutPrinciples = [1, 2, 3, 4];
 const focusItems = [1, 2, 3];
 
 const stats = [

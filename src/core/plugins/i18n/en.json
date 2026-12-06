@@ -14,11 +14,26 @@
         "AboutMe": {
             "title": "About Me",
             "more": "More About Me",
-            "text1": "I graduated in **mechanical engineering**, where I first met **C++** and studied **automation** and **IoT**. Compared with mechanical or electronic work, I fell for **programming**. I love building a complete system from scratch, one step at a time, and the satisfaction that brings. As Hayao Miyazaki put it: \"The important things in life are often troublesome. If we lived in a world without troubles, even 'troubles' would become enviable.\" To me, programming feels like **solving puzzles** — full of challenge and delight.",
-            "text2": "I care about **code quality** — **cleanliness**, **readability** and **maintainability** — and keep exploring how the field evolves. In development I am good at **grasping requirements quickly**, breaking abstract or complex problems into **clear logical architecture** and **actionable strategy**, so projects stay on schedule.",
-            "text3": "On a team I **listen** and **synthesise** different viewpoints, using **structured thinking** and **clear communication** to help everyone focus on the core problem and land solutions that are both **practical** and **extensible**. I believe good working culture comes from clear **architecture** and a sustainable **development rhythm**.",
-            "text4": "I treat **AI agents** as teammates, not autocomplete: they read requirements, sweep messages, boards and issues into a to-do list, implement and verify their own work, and then a **second model cross-reviews the code**. Project knowledge and hard-won lessons live in **persistent memory and conventions**, so any new session picks up exactly where the last one stopped. That **workflow** is how I run the frontend of four products alone, with **5,800+ commits**, and shipped an app to **both app stores** — raising speed and quality together instead of trading one for the other.",
-            "text5": "Most products get to **80%**; what really separates them is the final **20%** of detail and experience. I keep polishing **architecture**, **performance** and **interaction** until a product feels smoother, more intuitive and more professional — taking it from \"usable\" to \"**excellent**\"."
+            "lead1": "I studied mechanical engineering, but writing **C++** and building **IoT** projects at university showed me that what I enjoy most is building a complete system from scratch — so I went straight into software after graduating.",
+            "lead2": "Over 6+ years I have moved from equipment programming and brokerage systems through full-stack work to frontend and product. Today I am **the sole frontend engineer at MomentX**, owning four products, and I shipped an app I built from scratch to the **App Store and Google Play**.",
+            "principles": {
+                "1": {
+                    "title": "Think in whole systems",
+                    "text": "Having worked on databases, APIs and deployment, I make frontend decisions with the **backend, data and operations** in mind — not just the screen."
+                },
+                "2": {
+                    "title": "Make complexity clear",
+                    "text": "I get to the core of a requirement quickly and break it into **clear architecture and actionable steps**, keeping team discussions structured and projects moving."
+                },
+                "3": {
+                    "title": "AI as a teammate",
+                    "text": "**AI agents** implement and verify their own work, a second model cross-reviews it, and project knowledge lives in persistent memory — so one person can keep both **speed and quality**."
+                },
+                "4": {
+                    "title": "Own the last 20%",
+                    "text": "Most products reach 80%; the gap is in the final **detail and experience**. I keep refining architecture, performance and interaction until a product goes from usable to **excellent**."
+                }
+            }
         },
         "Stats": {
             "years": "Years building",
